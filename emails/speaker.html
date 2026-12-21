@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speaker Email Template</title>
+<style>
+:root{--ink:#1F2937;--blue:#006FA5}
+html,body{margin:0;background:#F3F4F6;color:#1F2937;font-family:Inter,"Segoe UI",Arial,sans-serif}
+.wrap{padding-top:8px}
+.hint-row{max-width:1000px;margin:0 auto;padding:0 20px 12px}
+.hint{display:inline-block;font-size:13px;color:#174f73;background:#e9f4fa;border-radius:6px;padding:6px 10px}
+#email img[data-slot]{cursor:pointer;outline:3px solid transparent;outline-offset:-3px;transition:outline-color .15s}
+#email img[data-slot]:hover,#email img[data-slot]:focus-visible{outline-color:#E0BA4D}
+.tip{position:fixed;z-index:20;pointer-events:none;background:#111827;color:#fff;font-size:12px;font-weight:700;padding:6px 10px;border-radius:6px;white-space:nowrap}
+.bar{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #dce5ea;box-shadow:0 2px 8px rgba(23,57,77,.06)}
+.bar-in{max-width:1000px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:#174f73;text-decoration:none;background:#fff;border:1px solid #c9d7e0;border-radius:20px;padding:8px 14px 8px 10px;white-space:nowrap;line-height:1}
+.back svg{display:block;flex:none}
+.back:hover{background:#e9f4fa;border-color:#9fc3d8}
+.ttl{flex:1;min-width:200px}
+.ttl b{display:block;font-size:18px;color:#174f73}
+.ttl span{font-size:13px;color:#566d7b}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.btn{font:inherit;font-size:14px;font-weight:700;border-radius:7px;padding:10px 15px;cursor:pointer;border:1px solid #006FA5}
+.btn.pri{background:#006FA5;color:#fff}.btn.pri:hover{background:#005a87}
+.btn.sec{background:#fff;color:#006FA5}.btn.sec:hover{background:#e9f4fa}
+.btn:focus-visible,.back:focus-visible{outline:3px solid #b87c0c;outline-offset:2px}
+.how{max-width:1000px;margin:16px auto 0;padding:0 20px}
+.how details{background:#e9f4fa;border-left:4px solid #1E6394;border-radius:4px;padding:12px 16px;font-size:14px}
+.how summary{font-weight:700;color:#174f73;cursor:pointer}
+.how ol{margin:10px 0 4px;padding-left:20px}.how li{margin:0 0 6px}
+.status{font-size:13px;color:#14613a;min-height:18px}
+.wrap{overflow-x:auto}
+@media(max-width:640px){.acts{width:100%}.btn{flex:1}}
+</style></head><body>
+<div class="bar"><div class="bar-in"><a class="back" href="../index.html#email" id="back"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M10 3.5 5.5 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Email Templates</a><div class="ttl"><b>Speaker template</b><span>For event announcements focused on a speaker: event details plus a highlighted guest speaker.</span></div>
+<div class="acts"><button class="btn pri" type="button" id="copy-email">Copy email</button><button class="btn sec" type="button" id="copy-code">Copy HTML code</button></div><div class="status" id="status" aria-live="polite"></div></div><div class="hint-row"><span class="hint">Tip: click any image in the email to replace it with your own. It’s cropped to the right size automatically.</span></div></div>
+<input type="file" id="picker" accept="image/*" hidden><div id="tip" class="tip" hidden>Click to replace image</div>
+<div class="wrap"><div id="email">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#F3F4F6" style="background:#F3F4F6;border-collapse:collapse"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffffff" style="width:600px;max-width:600px;background:#ffffff;border-collapse:collapse;border-top:6px solid #006FA5">
+<tr><td style="padding:24px 40px 20px;border-bottom:1px solid #E5E7EB"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse"><tr><td valign="middle"><img src="../logos/CenCal-Health_Logo_Horizontal_Color.png" data-hosted="https://www.cencalhealth.org/wp-content/uploads/2024/01/cencal-Logo_Horizontal.png" width="230" alt="CenCal Health" style="display:block;width:230px;height:auto;border:0"></td></tr></table></td></tr><tr><td style="padding:34px 40px 0"><p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.6;color:#006FA5;font-weight:700;margin:0px 0 8px 0;text-align:center">[Speaker series name]</p><h1 style="font-family:Arial,Helvetica,sans-serif;font-size:26px;line-height:1.2;color:#111827;font-weight:700;margin:0 0 24px 0;text-align:center">Lorem ipsum dolor sit amet, consectetur adipiscing elit</h1><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;margin:0 auto"><tr><td><img src="img/ph-320x320.png" data-embed data-slot="320x320" data-shape="circle" width="160" height="160" alt="[Describe the image]" style="display:block;width:160px;max-width:100%;height:auto;border:0"></td></tr></table><div style="height:14px;line-height:14px;font-size:14px">&nbsp;</div><p style="font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.6;color:#111827;font-weight:700;margin:0px 0 2px 0;text-align:center">[First Last]</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#4B5563;font-weight:400;margin:0px 0 22px 0;text-align:center">[Title, Organization]</p></td></tr><tr><td style="padding:0 40px 24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse"><tr><td bgcolor="#BBE0EF" align="center" style="background:#BBE0EF;padding:16px 20px"><p style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#0B2E44;font-weight:700;margin:0px 0 2px 0;text-align:center">[Monday, May 8] · [10 to 11 a.m.]</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6;color:#0B2E44;font-weight:400;margin:0px 0 0px 0;text-align:center">[Location name or online meeting link]</p></td></tr></table></td></tr><tr><td style="padding:0 40px"><p style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#1F2937;font-weight:400;margin:0px 0 14px 0;text-align:left">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus efficitur sapien in felis lobortis condimentum at vel ligula. Duis elementum justo eu auctor hendrerit. Nam vulputate lacus non tempus lobortis.</p><p style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#1F2937;font-weight:400;margin:0px 0 24px 0;text-align:left">Praesent in ultrices ante, et convallis augue. Sed sollicitudin leo dignissim, porta sapien consectetur, consequat orci. Nullam luctus accumsan dolor in condimentum.</p><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto"><tr><td><table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse"><tr><td bgcolor="#006FA5" style="background:#006FA5;border-radius:50px;padding:13px 28px"><a href="[Link URL]" style="font-family:Arial,Helvetica,sans-serif;font-size:15px;font-weight:700;color:#ffffff;text-decoration:none;display:inline-block">Save your seat</a></td></tr></table></td></tr></table><div style="height:34px;line-height:34px;font-size:34px">&nbsp;</div></td></tr><tr><td bgcolor="#F3F4F6" style="background:#F3F4F6;padding:28px 40px">
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#4B5563;margin:0 0 8px 0;font-weight:700">CenCal Health</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.6;color:#4B5563;margin:0 0 10px 0">4050 Calle Real, Santa Barbara, CA 93110<br>1288 Morro Street, Suite 100, San Luis Obispo, CA 93401</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.6;color:#4B5563;margin:0 0 10px 0">Member Services: 1-877-814-1861 (TTY: CA Relay at 711), Monday through Friday, 8 a.m. to 5 p.m.</p>
+<p style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.6;margin:0"><a href="https://www.cencalhealth.org" style="color:#006FA5;text-decoration:underline">www.cencalhealth.org</a></p></td></tr>
+</table></td></tr></table>
+</div></div>
+<script>
+const st=document.getElementById('status');
+function toData(src){return fetch(src).then(r=>r.blob()).then(bl=>new Promise(res=>{const f=new FileReader();f.onload=()=>res(f.result);f.readAsDataURL(bl)}))}
+async function clean(){const c=document.getElementById('email').cloneNode(true);c.querySelectorAll('img[data-hosted]').forEach(i=>{i.src=i.dataset.hosted;i.removeAttribute('data-hosted')});for(const i of c.querySelectorAll('img[data-embed]')){try{i.src=await toData(i.getAttribute('src'))}catch(e){}i.removeAttribute('data-embed')}c.querySelectorAll('img[data-slot]').forEach(i=>{['data-slot','data-shape','tabindex','role','aria-label'].forEach(a=>i.removeAttribute(a))});return c}
+function doc(inner){return '<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Speaker</title></head><body style="margin:0;padding:0;background:#F3F4F6">\n'+inner.trim()+'\n</body></html>'}
+function say(t){st.textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>st.textContent='',3500)}
+async function copyRich(html,text){try{await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([text],{type:'text/plain'})})]);return true}catch(e){}
+  const box=document.createElement('div');box.innerHTML=html;box.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(box);const r=document.createRange();r.selectNodeContents(box);const s=getSelection();s.removeAllRanges();s.addRange(r);let ok=false;try{ok=document.execCommand('copy')}catch(e){}s.removeAllRanges();box.remove();return ok}
+async function copyText(t){try{await navigator.clipboard.writeText(t);return true}catch(e){}const a=document.createElement('textarea');a.value=t;a.style.cssText='position:fixed;left:-9999px';document.body.appendChild(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();return ok}
+document.getElementById('copy-email').addEventListener('click',async()=>{const c=await clean();say(await copyRich(c.innerHTML,c.innerText)?'Copied. Paste it into a new Outlook message.':'Couldn’t copy automatically. Select the email below and copy it.')});
+document.getElementById('copy-code').addEventListener('click',async()=>{say(await copyText(doc((await clean()).innerHTML))?'HTML code copied.':'Couldn’t copy automatically.')});
+const picker=document.getElementById('picker'),tip=document.getElementById('tip');let target=null;
+document.querySelectorAll('#email img[data-slot]').forEach(im=>{im.tabIndex=0;im.setAttribute('role','button');im.setAttribute('aria-label','Replace this image');
+  im.addEventListener('click',()=>{target=im;picker.value='';picker.click()});
+  im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();im.click()}});
+  im.addEventListener('mousemove',e=>{tip.hidden=false;tip.style.left=(e.clientX+14)+'px';tip.style.top=(e.clientY+14)+'px'});
+  im.addEventListener('mouseleave',()=>tip.hidden=true)});
+picker.addEventListener('change',()=>{const f=picker.files&&picker.files[0];if(!f||!target)return;const url=URL.createObjectURL(f);const src=new Image();
+  src.onload=()=>{const [w,h]=target.dataset.slot.split('x').map(Number);const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');
+    x.fillStyle='#fff';x.fillRect(0,0,w,h);const circ=target.dataset.shape==='circle';if(circ){x.save();x.beginPath();x.arc(w/2,h/2,Math.min(w,h)/2,0,Math.PI*2);x.clip()}
+    const s=Math.max(w/src.width,h/src.height),dw=src.width*s,dh=src.height*s;x.drawImage(src,(w-dw)/2,(h-dh)/2,dw,dh);if(circ)x.restore();if(target.dataset.shape==='title'){for(let y=0;y<h;y++){const t=y/h;const a=Math.min(0.96,0.18+0.80*Math.pow(Math.max(0,Math.min(1,(t-0.22)/0.6)),1.2));x.fillStyle='rgba(0,38,64,'+a+')';x.fillRect(0,y,w,1)}x.fillStyle='#fff';x.font='bold 26px Arial, Helvetica, sans-serif';if('letterSpacing' in x)x.letterSpacing='2.5px';x.textBaseline='top';x.fillText(target.dataset.eyebrow||'',80,h-205);if('letterSpacing' in x)x.letterSpacing='0px';x.fillStyle='#fff';x.font='bold 92px Arial, Helvetica, sans-serif';x.fillText(target.dataset.title||'',76,h-168)}if(target.dataset.shape==='fade'){const g=x.createLinearGradient(0,h*0.30,0,h*0.88);g.addColorStop(0,'rgba(0,78,120,0)');g.addColorStop(1,'rgba(0,78,120,1)');x.fillStyle=g;x.fillRect(0,0,w,h)}
+    target.src=c.toDataURL('image/jpeg',0.86);target.removeAttribute('data-embed');target.removeAttribute('data-hosted');target.alt=f.name.replace(/\.[^.]+$/,'').replace(/[-_]+/g,' ');URL.revokeObjectURL(url);say('Image added. Copy the email when you’re ready.')};
+  src.onerror=()=>say('That file couldn’t be opened as an image.');src.src=url});
+document.getElementById('back').addEventListener('click',e=>{if(history.length>1&&document.referrer){e.preventDefault();history.back()}});
+</script>
+</body></html>
